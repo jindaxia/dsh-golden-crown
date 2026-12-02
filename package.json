@@ -1,5 +1,5 @@
 {
-  "name": "@local/dsh-golden-crown",
+  "name": "dsh-golden-crown",
   "version": "1.0.0",
   "description": "Gold sidebar brand with a crowned whale for DeepSeek Harness",
   "type": "module",

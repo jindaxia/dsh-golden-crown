@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-golden-crown',
+  id: 'dsh-golden-crown',
   factory(require) {
     const React = require('react');
     const h = React.createElement;
@@ -118,7 +118,7 @@ window.__ModuleLoader__.load({
       ':has(> * > * > * > [data-dgc-mark]){overflow:visible}',
     ].join('')
 
-    const CSS_TAG = '@local/dsh-golden-crown/brand-overflow.css'
+    const CSS_TAG = 'dsh-golden-crown/brand-overflow.css'
 
     /* Install the unclipping style tag.
        The attribute selector MUST quote its value: the id contains '@' and '/',
@@ -135,7 +135,7 @@ window.__ModuleLoader__.load({
       }
       if (existing !== null) return function () {}
       const tag = document.createElement('style')
-      tag.dataset.plugin = '@local/dsh-golden-crown'
+      tag.dataset.plugin = 'dsh-golden-crown'
       tag.dataset.pluginCss = CSS_TAG
       tag.textContent = CSS
       document.head.appendChild(tag)
